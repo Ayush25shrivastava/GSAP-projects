@@ -25,3 +25,5 @@ This is a modern, animated event website for **Udbhav 2026**, the annual Youth S
 - Modify `src/components/Events.jsx` to update tracks.
 - Modify `src/components/Schedule.jsx` to update timeline.
 - Modify `src/components/Speakers.jsx` to update speaker list.
+## Deployed Link: 
+iic-task-six.vercel.app
